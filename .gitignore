@@ -1,0 +1,12 @@
+node_modules
+dist
+.env
+.env.*
+!.env.example
+
+# Local Netlify folder
+.netlify
+
+.env
+node_modules
+dist
